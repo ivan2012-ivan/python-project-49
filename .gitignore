@@ -1,3 +1,5 @@
 .venv
 .DS_Store
-.python-version
+.python-versionbrain_even.cast
+uv
+brain_even.cast
