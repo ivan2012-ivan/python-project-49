@@ -22,7 +22,11 @@ cd python-project-49
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель --> 
+
+## Игра Brain Even - определение четности и не четности числа.
+
+[![asciicast](https://asciinema.org/a/WBT0RDWycgFXrTas.svg)](https://asciinema.org/a/WBT0RDWycgFXrTas)
 
 ---
 
