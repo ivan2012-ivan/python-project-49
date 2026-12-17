@@ -28,6 +28,11 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/WBT0RDWycgFXrTas.svg)](https://asciinema.org/a/WBT0RDWycgFXrTas)
 
+## Игра Brain Calc - игра калькулятор.
+
+[![asciicast](https://asciinema.org/a/oulYbfref64D5Ll6.svg)](https://asciinema.org/a/oulYbfref64D5Ll6)
+
+
 ---
 
 <details>
