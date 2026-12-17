@@ -1,12 +1,14 @@
 from random import random
 import prompt
-from brain_games.cli import welcome_user 
+from brain_games.cli import welcome_user
+from brain_games.random import number
 
-def even_numbered():
+def even_numbered(name=None):
+    if name is None:
+        name = welcome_user()
     i = 0
-    name = welcome_user()
     while i < 3:
-        num = round(random()*100)
+        num = number()
         print (num)
         user = prompt.string()
         i += 1
@@ -21,8 +23,9 @@ def even_numbered():
             return
         else:
             print ('Correct!')
+        print (f'Congratulations, {name}!')
 
-    print (f'Congratulations, {name}!')
+    
 
 
 if __name__ == '__main__':
