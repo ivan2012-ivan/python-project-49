@@ -32,6 +32,9 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/oulYbfref64D5Ll6.svg)](https://asciinema.org/a/oulYbfref64D5Ll6)
 
+## Игра Brain GCD - игра поиск общего знаменателя.
+
+[![asciicast](https://asciinema.org/a/pzTz4BS5CtIAiwZ2.svg)](https://asciinema.org/a/pzTz4BS5CtIAiwZ2)
 
 ---
 
