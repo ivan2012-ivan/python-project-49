@@ -3,6 +3,7 @@ from brain_games.module import greet
 from brain_games.game.brain_calc import calculator
 from brain_games.game.brain_even import even_numbered
 from brain_games.game.brain_gcd import nod
+from brain_games.game.brain_progression import progression
 
 
 
@@ -12,6 +13,7 @@ def main():
     even_numbered(name)
     calculator(name)
     nod(name)
+    progression(name)
 
 
 if __name__ == '__main__':

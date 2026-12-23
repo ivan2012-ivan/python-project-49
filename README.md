@@ -36,6 +36,10 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/pzTz4BS5CtIAiwZ2.svg)](https://asciinema.org/a/pzTz4BS5CtIAiwZ2)
 
+## Игра Brain Progression - игра поиск арифметическая прогрессия.
+
+[![asciicast](https://asciinema.org/a/MC6r1hAJRTPvoJ3R.svg)](https://asciinema.org/a/MC6r1hAJRTPvoJ3R)
+
 ---
 
 <details>
