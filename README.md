@@ -40,6 +40,11 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/MC6r1hAJRTPvoJ3R.svg)](https://asciinema.org/a/MC6r1hAJRTPvoJ3R)
 
+
+## Игра Brain Prime - определение простого числа.
+
+[![asciicast](https://asciinema.org/a/V8a0Z42qnrOFCyXF.svg)](https://asciinema.org/a/V8a0Z42qnrOFCyXF)
+
 ---
 
 <details>

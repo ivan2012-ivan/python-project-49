@@ -17,6 +17,7 @@ brain-even = "brain_games.game.brain_even:even_numbered"
 brain-calc = "brain_games.game.brain_calc:calculator"
 brain-gcd = "brain_games.game.brain_gcd:nod"
 brain-progression = "brain_games.game.brain_progression:progression"
+brain-prime = "brain_games.game.brain_prime:prime"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]

@@ -1,0 +1,39 @@
+from random import random
+import prompt
+from brain_games.cli import welcome_user
+from brain_games.random import number
+
+def prime(name=None):
+    if name is None:
+        name = welcome_user()
+    i = 0
+    while i < 3:
+        num = number()
+        print (num)
+        user = prompt.string()
+        if num < 2:
+            answer = 'no'
+
+        if num == 2:
+            answer = 'yes'
+
+
+        divider = 2
+        while divider <= num / 2:
+            if num % divider == 0:
+                answer = 'no'
+                break
+            divider = divider + 1
+
+            answer = 'yes'
+        i += 1
+
+        if answer != user:
+            print (f"'{user}' is the wrong answer ;(. The correct answer was '{answer}'.\nLet's try again, {name}")
+            return
+        else:
+            print ('Correct!')
+    print (f'Congratulations, {name}!')
+
+if __name__ == '__main__':
+    prime()
