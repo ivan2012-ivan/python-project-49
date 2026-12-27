@@ -10,8 +10,9 @@ def prime(name=None):
     i = 0
     while i < 3:
         num = number()
-        print (num)
+        print (f'Question: {num}')
         user = prompt.string()
+        print (f'Your answer: {user}')
         if num < 2:
             answer = 'no'
 

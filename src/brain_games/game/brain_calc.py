@@ -12,8 +12,9 @@ def calculator(name=None):
         num_1 = number()
         num_2 = number()
         operator = ran_oper()
-        print (f'{num_1} {operator} {num_2}')
+        print (f'Question: {num_1} {operator} {num_2}')
         user = prompt.string()
+        print (f'Your answer: {user}')
         i += 1
 
         if operator == '+':

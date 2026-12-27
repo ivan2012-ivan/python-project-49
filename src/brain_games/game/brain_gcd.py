@@ -11,8 +11,9 @@ def nod(name=None):
     while i < 3:
         num_1 = number()
         num_2 = number()
-        print (f'{num_1} {num_2}')
+        print (f'Question: {num_1} {num_2}')
         user = prompt.string()
+        print (f'Your answer: {user}')
         i += 1
 
         if num_1 == 0 or num_2 == 0:

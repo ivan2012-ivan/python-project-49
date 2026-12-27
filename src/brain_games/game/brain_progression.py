@@ -25,8 +25,9 @@ def progression(name=None):
                 num_new = num_new + ' ' + str(currentElement)
             s += 1
         
-        print (num_new)
+        print (f'Question: {num_new}')
         user = prompt.string()
+        print (f'Your answer: {user}')
 
         s = 0
         num_new = ''
