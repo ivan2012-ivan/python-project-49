@@ -6,6 +6,7 @@ from brain_games.random import number
 def prime(name=None):
     if name is None:
         name = welcome_user()
+    print('Answer "yes" if given number is prime. Otherwise answer "no".')
     i = 0
     while i < 3:
         num = number()

@@ -6,6 +6,7 @@ from brain_games.random import number, ran_oper, index, step
 def progression(name=None):
     if name is None:
         name = welcome_user()
+    print('What number is missing in the progression?')
     i = 0
     s = 1
     num_new = ''

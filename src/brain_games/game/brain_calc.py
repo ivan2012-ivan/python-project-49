@@ -6,6 +6,7 @@ from brain_games.random import number, ran_oper
 def calculator(name=None):
     if name is None:
         name = welcome_user()
+    print('What is the result of the expression?')
     i = 0
     while i < 3:
         num_1 = number()

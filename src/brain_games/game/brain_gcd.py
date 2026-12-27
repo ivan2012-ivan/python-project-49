@@ -6,6 +6,7 @@ from brain_games.random import number, ran_oper
 def nod(name=None):
     if name is None:
         name = welcome_user()
+    print('Find the greatest common divisor of given numbers.')
     i = 0
     while i < 3:
         num_1 = number()

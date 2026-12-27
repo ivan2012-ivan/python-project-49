@@ -6,6 +6,7 @@ from brain_games.random import number
 def even_numbered(name=None):
     if name is None:
         name = welcome_user()
+    print ('Answer "yes" if the number is even, otherwise answer "no".')
     i = 0
     while i < 3:
         num = number()
