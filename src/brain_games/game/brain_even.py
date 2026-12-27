@@ -10,8 +10,9 @@ def even_numbered(name=None):
     i = 0
     while i < 3:
         num = number()
-        print (num)
+        print (f'Question: {num}')
         user = prompt.string()
+        print (f'Your answer: {user}')
         i += 1
 
         if num % 2 == 0:
