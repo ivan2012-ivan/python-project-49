@@ -20,7 +20,7 @@ def progression(name=None):
         while s <= ind:
             currentElement = num + s * st
             if s == random:
-                num_new = num_new + ' ' + '...'
+                num_new = num_new + ' ' + '..'
             else:
                 num_new = num_new + ' ' + str(currentElement)
             s += 1
