@@ -25,7 +25,7 @@ def progression(name=None):
                 num_new = num_new + ' ' + str(currentElement)
             s += 1
         
-        print (f'Question: {num_new}')
+        print (f'Question:{num_new}')
         user = prompt.string()
         print (f'Your answer: {user}')
 
@@ -37,7 +37,7 @@ def progression(name=None):
         i += 1
 
         if answer != user:
-            print (f"'{user}' is the wrong answer ;(. The correct answer was '{answer}'.\nLet's try again, {name}")
+            print (f"'{user}' is the wrong answer ;(. The correct answer was '{answer}!'.\nLet's try again, {name}")
             return
         else:
             print ('Correct!')

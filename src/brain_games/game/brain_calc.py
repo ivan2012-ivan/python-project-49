@@ -25,7 +25,7 @@ def calculator(name=None):
             answer = str(num_1 * num_2)
 
         if answer != user:
-            print (f"'{user}' is the wrong answer ;(. The correct answer was '{answer}'.\nLet's try again, {name}")
+            print (f"'{user}' is the wrong answer ;(. The correct answer was '{answer}!'.\nLet's try again, {name}")
             return
         else:
             print ('Correct!')
