@@ -11,11 +11,6 @@ from brain_games.game.brain_prime import prime
 def main():
     greet()
     name = welcome_user()
-    even_numbered(name)
-    calculator(name)
-    nod(name)
-    progression(name)
-    prime(name)
 
 if __name__ == '__main__':
     main()
